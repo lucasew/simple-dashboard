@@ -29,7 +29,7 @@ jobs:
         git config user.name actions-bot
         git config user.email actions-bot@users.noreply.github.com
 
-    - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5
+    - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
 
     - name: Create Pull Request if there is new stuff from updaters
       uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
