@@ -3,8 +3,8 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/go-ole/go-ole v1.2.6 h1:/Fpf6oFPoeFik9ty7siob0G6Ke8QvQEuVcuChpwXzpY=
 github.com/go-ole/go-ole v1.2.6/go.mod h1:pprOEPIfldk/42T2oK7lQ4v4JSDwmV0As9GaiUsvbm0=
-github.com/lucasew/go-getlistener v0.0.0-20261126183710-e05b86f6c8fc h1:mhWFyoMp20dMwLW9UHMO56KiPPcTxouLF+xTESbHJjk=
-github.com/lucasew/go-getlistener v0.0.0-20261126183710-e05b86f6c8fc/go.mod h1:fiNB6DNrGKzsaEHQtOgO/G+8mwgKqy8N8ptQd+SKElU=
+github.com/lucasew/go-getlistener v0.0.0-20261218103557-6ff30a01cf51 h1:65AyoNsTUIaQ7OEXPEcj8EiThe7amjmkOcmwzZFUFbM=
+github.com/lucasew/go-getlistener v0.0.0-20261218103557-6ff30a01cf51/go.mod h1:fiNB6DNrGKzsaEHQtOgO/G+8mwgKqy8N8ptQd+SKElU=
 github.com/lucasew/gocfg v0.0.0-20251220230948-b6abd4517e0e h1:6+kmVRryyPoMfR7n0Tf8L/WtJhegsdJnNsBAFWvKEYk=
 github.com/lucasew/gocfg v0.0.0-20251220230948-b6abd4517e0e/go.mod h1:kkmvQkm0PNEN5T8SD4w1ZKNu3iBrsIp951uehrO0cRM=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
